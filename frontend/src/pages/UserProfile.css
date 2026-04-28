@@ -1,0 +1,265 @@
+.user-profile-container {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  background-color: #000;
+  overflow-y: auto;
+  padding-bottom: 70px;
+}
+
+.profile-loading {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  color: #808080;
+}
+
+.loading-spinner {
+  width: 40px;
+  height: 40px;
+  border: 3px solid #333;
+  border-top-color: #fe2c55;
+  border-radius: 50%;
+  animation: rotate 1s linear infinite;
+}
+
+@keyframes rotate {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.profile-loading p {
+  margin-top: 16px;
+  font-size: 14px;
+}
+
+.no-login {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  color: #808080;
+}
+
+.no-login p {
+  margin-top: 16px;
+  font-size: 16px;
+}
+
+.no-login .back-btn {
+  margin-top: 24px;
+  padding: 12px 48px;
+  border-radius: 24px;
+  background-color: #1a1a1a;
+  color: #fff;
+  font-size: 16px;
+  font-weight: 500;
+  transition: background-color 0.2s;
+}
+
+.no-login .back-btn:active {
+  background-color: #252525;
+}
+
+.header-back {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 48px 16px 16px;
+  position: relative;
+}
+
+.header-back .back-btn {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background-color: rgba(255, 255, 255, 0.1);
+  transition: background-color 0.2s;
+}
+
+.header-back .back-btn:active {
+  background-color: rgba(255, 255, 255, 0.2);
+}
+
+.header-title {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 16px;
+  font-weight: 600;
+  color: #fff;
+}
+
+.profile-header {
+  background: linear-gradient(180deg, #1a1a1a 0%, #000 100%);
+}
+
+.profile-info {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 0 16px 24px;
+}
+
+.profile-avatar {
+  width: 96px;
+  height: 96px;
+  border-radius: 50%;
+  border: 3px solid #333;
+  object-fit: cover;
+  margin-bottom: 12px;
+}
+
+.profile-nickname {
+  font-size: 20px;
+  font-weight: 600;
+  color: #fff;
+  margin-bottom: 4px;
+}
+
+.profile-username {
+  font-size: 14px;
+  color: #808080;
+  margin-bottom: 8px;
+}
+
+.profile-bio {
+  font-size: 14px;
+  color: #b3b3b3;
+  line-height: 1.4;
+  max-width: 280px;
+}
+
+.profile-stats {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 16px 20px;
+}
+
+.stat-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 0 20px;
+}
+
+.stat-divider {
+  width: 1px;
+  height: 24px;
+  background-color: #333;
+}
+
+.stat-value {
+  font-size: 18px;
+  font-weight: 600;
+  color: #fff;
+}
+
+.stat-label {
+  font-size: 12px;
+  color: #808080;
+  margin-top: 2px;
+}
+
+.profile-actions {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 0 16px 24px;
+}
+
+.profile-actions .follow-btn {
+  flex: 1;
+  max-width: 160px;
+  height: 40px;
+  border: none;
+  border-radius: 4px;
+  background-color: #fe2c55;
+  color: #fff;
+  font-size: 14px;
+  font-weight: 600;
+  transition: all 0.2s;
+}
+
+.profile-actions .follow-btn.following {
+  background-color: #1a1a1a;
+  border: 1px solid #333;
+  color: #fff;
+}
+
+.profile-actions .follow-btn:active {
+  opacity: 0.8;
+}
+
+.profile-actions .chat-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  width: 100px;
+  height: 40px;
+  border: 1px solid #333;
+  border-radius: 4px;
+  background-color: transparent;
+  color: #fff;
+  font-size: 14px;
+  font-weight: 500;
+  transition: background-color 0.2s;
+}
+
+.profile-actions .chat-btn:active {
+  background-color: #1a1a1a;
+}
+
+.profile-tabs {
+  display: flex;
+  align-items: center;
+  border-bottom: 1px solid #333;
+}
+
+.profile-tab {
+  flex: 1;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  font-size: 14px;
+  color: #808080;
+  transition: all 0.2s;
+}
+
+.profile-tab.active {
+  color: #fff;
+  font-weight: 600;
+}
+
+.profile-tab.active::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 40px;
+  height: 2px;
+  background-color: #fff;
+}
+
+.profile-content {
+  flex: 1;
+  overflow-y: auto;
+}

@@ -1,0 +1,106 @@
+.share-modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.5);
+  z-index: 1000;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+}
+
+.share-modal {
+  width: 100%;
+  max-width: 500px;
+  background-color: #1a1a1a;
+  border-radius: 16px 16px 0 0;
+  animation: slideUp 0.3s ease-out;
+}
+
+@keyframes slideUp {
+  from {
+    transform: translateY(100%);
+  }
+  to {
+    transform: translateY(0);
+  }
+}
+
+.share-modal-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 20px;
+  border-bottom: 1px solid #333;
+}
+
+.share-title {
+  font-size: 16px;
+  font-weight: 600;
+  color: #fff;
+}
+
+.share-count {
+  font-size: 14px;
+  color: #808080;
+}
+
+.share-options {
+  display: flex;
+  flex-wrap: wrap;
+  padding: 20px;
+  gap: 16px;
+}
+
+.share-option {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  cursor: pointer;
+  transition: transform 0.2s;
+  flex: 1;
+  min-width: 60px;
+  max-width: 80px;
+}
+
+.share-option:active {
+  transform: scale(0.95);
+}
+
+.share-icon {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 8px;
+}
+
+.share-name {
+  font-size: 12px;
+  color: #fff;
+  text-align: center;
+}
+
+.share-modal-footer {
+  padding: 16px 20px;
+  border-top: 1px solid #333;
+}
+
+.cancel-btn {
+  width: 100%;
+  height: 44px;
+  border-radius: 22px;
+  background-color: #333;
+  color: #fff;
+  font-size: 16px;
+  font-weight: 500;
+  transition: background-color 0.2s;
+}
+
+.cancel-btn:active {
+  background-color: #444;
+}

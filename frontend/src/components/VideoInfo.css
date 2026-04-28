@@ -1,0 +1,62 @@
+.video-info {
+  position: absolute;
+  left: 16px;
+  right: 80px;
+  bottom: 100px;
+  z-index: 20;
+}
+
+.video-user {
+  margin-bottom: 8px;
+}
+
+.username {
+  font-size: 16px;
+  font-weight: 600;
+  color: #fff;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.5);
+}
+
+.video-title {
+  font-size: 14px;
+  color: #fff;
+  margin-bottom: 6px;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.5);
+  line-height: 1.4;
+  overflow: hidden;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+}
+
+.video-description {
+  font-size: 13px;
+  color: rgba(255, 255, 255, 0.9);
+  margin-bottom: 12px;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.5);
+  line-height: 1.4;
+  overflow: hidden;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+}
+
+.video-music {
+  display: flex;
+  align-items: center;
+}
+
+.music-icon {
+  display: flex;
+  align-items: center;
+  margin-right: 8px;
+}
+
+.music-text {
+  font-size: 13px;
+  color: #fff;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.5);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
